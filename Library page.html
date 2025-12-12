@@ -1,0 +1,148 @@
+<!DOCTYPE HTML>
+<!--
+	Solid State by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Online Media Library - Iebrahem Kabak Portfolio</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Page Wrapper -->
+			<div id="page-wrapper">
+
+				<!-- Header -->
+					<header id="header" class="alt">
+						<h1><a href="index.html">Portfolio</a></h1>
+						<nav>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<div class="inner">
+							<h2>Menu</h2>
+							<ul class="links">
+								<li><a href="#banner">Home</a></li>
+								<li><a href="#one">About</a></li>
+								<li><a href="#two">Projects</a></li>
+								<li><a href="#three">Library</a></li>
+								<li><a href="#footer">Contact</a></li>
+							</ul>
+							<a href="#" class="close">Close</a>
+						</div>
+					</nav>
+
+				<!-- Wrapper -->
+					<section id="wrapper">
+						<header>
+							<div class="inner">
+								<h2>Online Media Library – PyQt6 + Flask</h2>
+								<p>📚Genre: Desktop Application • Frontend: PyQt6 • Backend: Flask • Storage: JSON</p>
+							</div>
+						</header>
+
+						<!-- Content -->
+							<div class="wrapper">
+								<div class="inner">
+
+									<h3 class="major">The Concept</h3>
+									<p>A modern, lightweight online movie library system built with a PyQt6 frontend, a Flask backend, and JSON-based data storage. Users can browse available films, borrow and return them, and manage the collection through a clean interface that communicates with a local server.</p>
+
+									<h3 class="major">How to Run the Project</h3>
+									<p>To run the project, you need:</p>
+									<p><strong>Python 3.x</strong><br>PyQt6<br>Flask</p>
+									<p><strong>Install missing packages:</strong><br><code>pip install PyQt6 flask</code></p>
+									<p>Ensure your project folder contains:</p>
+									<ul>
+										<li>app.py (Flask backend)</li>
+										<li>Your PyQt6 GUI script</li>
+										<li>The data.json file</li>
+									</ul>
+									<p><strong>Start the Flask backend:</strong><br><code>python app.py</code></p>
+									<p>When successful, you will see:<br><code>Debugger is active</code><br>The local server will launch at:<br><code>http://127.0.0.1:5000/</code></p>
+									<p>Run your PyQt frontend. It will automatically connect to the backend and load the JSON data.</p>
+
+									<h3 class="major">Project Overview</h3>
+									<p>This system functions as a digital library for films and movies. You can:</p>
+									<ul>
+										<li>Display a full list of available media</li>
+										<li>View movie/film metadata</li>
+										<li>Sort by category</li>
+										<li>Search by availability</li>
+										<li>Borrow or return movies</li>
+										<li>Add new titles</li>
+										<li>Remove existing titles</li>
+										<li>Delete entries</li>
+										<li>Refresh the interface to reload updated data instantly</li>
+									</ul>
+									<p>The GUI and backend stay synced using Flask API routes.</p>
+
+									<h3 class="major">How the System Works</h3>
+									<p><strong>Frontend – PyQt6</strong><br>The interface is built using PyQt6 and includes:</p>
+									<ul>
+										<li>Interactive tables and category menus</li>
+										<li>Add / Remove buttons for managing the library</li>
+										<li>Borrow / Return functionality</li>
+										<li>A refresh button to sync with the backend</li>
+										<li>Clean and responsive layout</li>
+									</ul>
+									<p>PyQt sends requests to Flask and updates the UI using data stored in JSON.</p>
+
+									<p><strong>Backend – Flask</strong><br>Flask handles:</p>
+									<ul>
+										<li>GET requests (fetching the full media list)</li>
+										<li>POST requests (adding new media)</li>
+										<li>PUT requests (borrowing/returning)</li>
+										<li>DELETE requests (removing media)</li>
+									</ul>
+									<p>It ensures smooth communication and data consistency.</p>
+
+									<p><strong>Data Storage – JSON</strong><br>All movies are stored in a simple, structured JSON file, which includes:</p>
+									<ul>
+										<li>Title</li>
+										<li>Category</li>
+										<li>Availability</li>
+										<li>Metadata about each film</li>
+									</ul>
+									<p>JSON keeps the system lightweight and easy to maintain.</p>
+
+									<section class="features">
+										<article>
+											<a href="#" class="image"><img src="images/online library gui.png" alt="Online Media Library GUI" /></a>
+											<h3 class="major">Library GUI Screenshot</h3>
+											<p>A glimpse into the clean interface of the Online Media Library.</p>
+										</article>
+										<article>
+											<a href="#" class="image"><img src="images/online library showcasing image.png" alt="Online Library Website Showcase" /></a>
+											<h3 class="major">Library Website Showcase</h3>
+											<p>A showcase of the Online Media Library website interface.</p>
+										</article>
+									</section>
+
+								</div>
+							</div>
+
+					</section>
+
+
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
